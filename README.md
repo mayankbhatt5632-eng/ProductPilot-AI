@@ -1,6 +1,31 @@
 # 🚀 ProductPilot AI
 ### AI-Powered Product Decision Intelligence Platform
 
+---
+
+## 🖥️ Application Screenshots
+
+### Platform Overview
+![ProductPilot AI Overview](screenshots/Screenshot%202026-11-30%20at%207.07.19%E2%80%AFPM.png)
+
+### Product Analytics
+![Product Analytics Dashboard](screenshots/Screenshot%202026-11-30%20at%207.07.49%E2%80%AFPM.png)
+
+![Product Analytics Dashboard](screenshots/Screenshot%202026-11-30%20at%207.09.00%E2%80%AFPM.png)
+
+![Product Analytics Dashboard](screenshots/Screenshot%202026-11-30%20at%207.18.38%E2%80%AFPM.png)
+
+### Feedback Intelligence
+![Feedback Intelligence](screenshots/Screenshot%202026-11-30%20at%207.09.22%E2%80%AFPM.png)
+
+### AI Product Strategy
+![AI Product Strategy](screenshots/Screenshot%202026-11-30%20at%207.09.38%E2%80%AFPM.png)
+
+### Product Assistant
+![Product Assistant](screenshots/Screenshot%202026-11-30%20at%207.09.55%E2%80%AFPM.png)
+
+---
+
 ProductPilot AI is an intelligent product analytics platform designed to help product teams make data-driven decisions by combining quantitative product analytics, customer feedback intelligence, Retrieval-Augmented Generation (RAG), and multi-agent AI workflows.
 
 Built around a simulated e-commerce platform called **ShopSphere**, ProductPilot AI transforms product data and customer feedback into actionable product insights and strategic recommendations.

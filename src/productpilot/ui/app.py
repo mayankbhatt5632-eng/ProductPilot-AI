@@ -1,10 +1,18 @@
 import sys
 from pathlib import Path
+
+# Make project root available for imports BEFORE importing project modules
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 from src.productpilot.agents.analytics_agent import analytics_agent
 from src.productpilot.agents.feedback_agent import feedback_agent
 from src.productpilot.agents.product_strategy_agent import product_strategy_agent
 from src.productpilot.agents.supervisor import route_question
 
+import streamlit as st
 # Make project root available for imports
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 if str(PROJECT_ROOT) not in sys.path:

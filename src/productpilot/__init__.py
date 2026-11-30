@@ -1,0 +1,1 @@
+"""ProductPilot AI application package."""

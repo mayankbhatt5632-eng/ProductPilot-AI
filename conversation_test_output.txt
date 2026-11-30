@@ -1,0 +1,199 @@
+/Users/mayankbhatt/Downloads/ProductPilot-AI/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py:3940: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+W1130 14:41:11.817000 85357 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+
+--- QUESTION 1 ---
+
+PRODUCTPILOT AI - FEEDBACK INTELLIGENCE AGENT
+============================================================
+Question: What delivery problems are customers experiencing?
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11742.04it/s]
+/Users/mayankbhatt/Downloads/ProductPilot-AI/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py:3940: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+/Users/mayankbhatt/Downloads/ProductPilot-AI/.venv/lib/python3.12/site-packages/langchain_google_genai/chat_models.py:3940: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+
+RETRIEVED FEEDBACK EVIDENCE
+============================================================
+
+Feedback 1:
+Customer Support Ticket
+Priority: low
+Status: open
+Theme: delivery
+Customer Issue: The customer reports that the delivery estimate changed without an explanation. The case should be reviewed for a possible product experience issue.
+
+Source: support_ticket
+Record ID: TKT000618
+Theme: delivery
+Priority: low
+
+
+Feedback 2:
+Customer Support Ticket
+Priority: medium
+Status: closed
+Theme: delivery
+Customer Issue: The customer escalated the issue after the courier left the package at the wrong location. The case should be reviewed for a possible product experience issue.
+
+Source: support_ticket
+Record ID: TKT002381
+Theme: delivery
+Priority: medium
+
+
+Feedback 3:
+Customer Support Ticket
+Priority: medium
+Status: closed
+Theme: delivery
+Customer Issue: The customer escalated the issue after the courier left the package at the wrong location. They are requesting a clear resolution and an estimated timeframe.
+
+Source: support_ticket
+Record ID: TKT000040
+Theme: delivery
+Priority: medium
+
+
+Feedback 4:
+Customer Support Ticket
+Priority: medium
+Status: closed
+Theme: delivery
+Customer Issue: The customer reports that the delivery estimate changed without an explanation. They are requesting a clear resolution and an estimated timeframe.
+
+Source: support_ticket
+Record ID: TKT001461
+Theme: delivery
+Priority: medium
+
+
+Feedback 5:
+Customer Support Ticket
+Priority: medium
+Status: closed
+Theme: delivery
+Customer Issue: The customer reports that the parcel arrived later than the date shown. The case should be reviewed for a possible product experience issue.
+
+Source: support_ticket
+Record ID: TKT000617
+Theme: delivery
+Priority: medium
+
+
+MAIN CUSTOMER ISSUES
+============================================================
+- Delivery estimates changing without explanation (Records TKT000618, TKT001461)
+- Couriers leaving packages at the wrong location (Records TKT002381, TKT000040)
+- Parcels arriving later than the date shown (Record TKT000617)
+
+RECURRING THEMES
+============================================================
+- Delivery communication and tracking accuracy issues
+
+RECOMMENDATIONS
+============================================================
+- Investigate why delivery estimates change without explanation and improve transparency in shipping updates
+- Review last-mile courier performance and delivery instructions to prevent misdelivered packages
+- Establish clearer resolution workflows and estimated timeframes for customers experiencing delivery issues
+
+EVIDENCE LIMITATIONS
+============================================================
+The retrieved evidence is limited to five support tickets related to delivery. These records highlight specific customer complaints but do not establish the overall prevalence of these delivery issues across the entire customer base or complete dataset.
+
+PRODUCTPILOT AI - PRODUCT STRATEGY AGENT
+============================================================
+Question: What delivery problems are customers experiencing?
+
+PRODUCT PROBLEM
+============================================================
+Customers are experiencing delivery-related issues including unannounced changes to delivery estimates, parcels arriving past scheduled dates, and couriers dropping off packages at incorrect locations.
+
+QUANTITATIVE INSIGHTS
+============================================================
+- Quantitative analytics output returned no data for this query, so quantitative impact cannot be determined.
+
+CUSTOMER EVIDENCE
+============================================================
+- Support tickets TKT000618 and TKT001461 report that delivery estimates changed without explanation.
+- Support tickets TKT002381 and TKT000040 state that couriers left packages at the wrong location.
+- Support ticket TKT000617 indicates that a parcel arrived later than the date shown.
+
+BUSINESS IMPLICATIONS
+============================================================
+- Unreliable delivery estimates and misdelivered packages can erode customer trust and increase support ticket volume, though the exact scale across the entire customer base cannot be determined from the available records.
+
+PRIMARY RECOMMENDATION
+============================================================
+Investigate why delivery estimates change without explanation and improve transparency in shipping updates and last-mile courier performance.
+
+SUPPORTING ACTIONS
+============================================================
+- Review delivery instructions and last-mile courier performance to prevent misdelivered packages.
+- Establish clearer resolution workflows and estimated timeframes for customers experiencing delivery issues.
+
+PRIORITY
+============================================================
+Medium priority because customer frustration is evident from support tickets, but the overall prevalence across the entire customer base is currently unmeasured by analytics.
+
+CONFIDENCE
+============================================================
+Low confidence due to the limited sample size of five support tickets, which prevents generalizing the findings across the entire user base.
+
+LIMITATIONS
+============================================================
+- The analytics agent returned no quantitative data.
+- The retrieved evidence is limited to five support tickets and does not establish overall prevalence across the entire customer base.
+
+NEXT STEPS
+============================================================
+- Partner with operations and customer support to audit recent delivery exception tickets.
+- Request broader quantitative data from analytics regarding delivery failure rates and tracking update frequencies.
+
+============================================================
+HUMAN APPROVAL REQUIRED
+============================================================
+
+AI PRODUCT RECOMMENDATION:
+Investigate why delivery estimates change without explanation and improve transparency in shipping updates and last-mile courier performance.
+
+Priority:
+Medium priority because customer frustration is evident from support tickets, but the overall prevalence across the entire customer base is currently unmeasured by analytics.
+
+Confidence:
+Low confidence due to the limited sample size of five support tickets, which prevents generalizing the findings across the entire user base.
+
+Supporting Actions:
+- Review delivery instructions and last-mile courier performance to prevent misdelivered packages.
+- Establish clearer resolution workflows and estimated timeframes for customers experiencing delivery issues.
+
+============================================================
+Approve this recommendation? (yes/no): Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Users/mayankbhatt/Downloads/ProductPilot-AI/src/productpilot/graph/workflow.py", line 257, in run_productpilot
+    result = productpilot_workflow.invoke(initial_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mayankbhatt/Downloads/ProductPilot-AI/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ^^^^^^^^^^^^
+  File "/Users/mayankbhatt/Downloads/ProductPilot-AI/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 3084, in stream
+    for _ in runner.tick(
+             ^^^^^^^^^^^^
+  File "/Users/mayankbhatt/Downloads/ProductPilot-AI/.venv/lib/python3.12/site-packages/langgraph/pregel/_runner.py", line 210, in tick
+    run_with_retry(
+  File "/Users/mayankbhatt/Downloads/ProductPilot-AI/.venv/lib/python3.12/site-packages/langgraph/pregel/_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mayankbhatt/Downloads/ProductPilot-AI/.venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mayankbhatt/Downloads/ProductPilot-AI/.venv/lib/python3.12/site-packages/langgraph/_internal/_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mayankbhatt/Downloads/ProductPilot-AI/src/productpilot/graph/workflow.py", line 106, in approval_node
+    approval_result = request_human_approval(strategy)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mayankbhatt/Downloads/ProductPilot-AI/src/productpilot/human_in_loop/approval.py", line 29, in request_human_approval
+    decision = input("Approve this recommendation? (yes/no): ").strip().lower()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

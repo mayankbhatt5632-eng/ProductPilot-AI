@@ -1,0 +1,21 @@
+feature_id,feature_name,problem_theme,description,reach_per_quarter,impact,confidence_pct,effort_person_months,business_objective
+FEAT001,One-page checkout,checkout,Reduce steps between cart and order confirmation.,4200,8.5,88,3.0,conversion
+FEAT002,Delivery fee estimator,delivery,Show estimated shipping charges before payment.,3600,8.0,91,2.0,trust
+FEAT003,Saved payment methods,payments,Securely reuse a preferred payment method.,2800,7.5,82,2.5,retention
+FEAT004,Real-time order tracking,delivery,Provide clearer shipment milestones and delivery estimates.,3100,7.8,86,3.5,experience
+FEAT005,Self-service returns,returns,Let customers initiate and monitor eligible returns.,2400,8.2,84,4.0,cost_reduction
+FEAT006,Smarter product search,search,Improve relevance for synonyms and misspellings.,3900,8.7,79,5.0,discovery
+FEAT007,Personalized recommendations,recommendations,Rank suggestions using browsing and purchase signals.,2700,7.4,76,5.5,revenue
+FEAT008,Back-in-stock alerts,inventory,Notify customers when unavailable products return.,1800,6.8,90,1.5,retention
+FEAT009,Review photo uploads,reviews,Allow customers to attach product photos to reviews.,1500,6.2,93,2.0,trust
+FEAT010,Address validation,checkout,Catch invalid delivery addresses before order submission.,2200,7.6,89,2.0,reliability
+FEAT011,Subscription management,account,Give customers control over recurring orders.,900,6.5,73,3.5,retention
+FEAT012,Live chat handoff,support,Preserve context when chatbot conversations reach agents.,1300,7.1,81,3.0,support_efficiency
+FEAT013,Order edit window,orders,Allow limited changes shortly after order placement.,1700,7.7,78,4.0,experience
+FEAT014,Compare products,discovery,Compare specifications and prices side by side.,2100,6.9,85,3.0,conversion
+FEAT015,Accessible checkout,accessibility,Improve keyboard navigation and screen-reader support.,1100,8.0,87,3.5,accessibility
+FEAT016,Refund status timeline,returns,Explain each refund stage and expected settlement date.,1900,7.9,88,2.5,trust
+FEAT017,Low-stock messaging,inventory,Display accurate stock availability.,1600,6.4,80,2.0,conversion
+FEAT018,Wishlist sharing,account,Save and share curated product lists.,1000,5.8,92,2.0,engagement
+FEAT019,Checkout error recovery,payments,Preserve cart and form details after failed payment.,2600,8.9,85,3.0,conversion
+FEAT020,Delivery preference controls,delivery,Allow safe-place and delivery-slot preferences.,1400,6.7,77,4.0,experience

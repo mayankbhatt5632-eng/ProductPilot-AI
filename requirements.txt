@@ -1,0 +1,22 @@
+# Core data layer
+pandas>=2.2
+numpy>=1.26
+pydantic>=2.7
+python-dotenv>=1.0
+
+# AI orchestration (used in later milestones)
+langchain>=1.1
+langgraph>=1.0
+langchain-openai>=1.0
+langchain-google-genai>=3.0
+langchain-chroma>=1.0
+chromadb>=1.0
+
+# Database and app (used in later milestones)
+sqlalchemy>=2.0
+psycopg[binary]>=3.2
+streamlit>=1.40
+plotly>=5.24
+
+# Testing
+pytest>=8.0
